@@ -497,7 +497,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 0,
+    "annotate_start_num": 54,
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
@@ -901,6 +901,14 @@
     [
       "2d3a7c7c-6b11-479e-a93f-d6ace336c1fb",
       "Root"
+    ],
+    [
+      "62131a7f-5d2a-4837-b523-39859d548540",
+      "Line 1 southbound"
+    ],
+    [
+      "a131dd70-e411-4ba5-9e02-1ad573903952",
+      "Line 1 northbound"
     ]
   ],
   "text_variables": {

@@ -1,0 +1,7766 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e0224704-deba-4c46-8703-8db3692fd873")
+	(paper "A4")
+	(lib_symbols
+		(symbol "PCM_JLCPCB-Extended:LED, WS2812B, 5050"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 5.08 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Value" "WS2812B"
+				(at 1.27 -5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+				(at 1.27 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+				(at 2.54 -9.525 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "RGB LED with integrated controller"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C22461793"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "RGB LED NeoPixel addressable"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED, WS2812B, 5050_0_0"
+				(text "RGB"
+					(at 2.286 -4.191 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(symbol "LED, WS2812B, 5050_0_1"
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 1.778 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.556) (xy 1.778 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -3.556) (xy 2.667 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 5.08)
+					(end -5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LED, WS2812B, 5050_1_1"
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "DOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Line 1 southbound"
+		(exclude_from_sim no)
+		(at 22.606 14.224 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4d4ec313-b25b-43de-b8d1-b9f33c8cc60b")
+	)
+	(junction
+		(at 87.63 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0120486e-3788-4873-8f16-0ce297a43801")
+	)
+	(junction
+		(at 41.91 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01219a82-3d77-46ef-b1e3-606998cbaa26")
+	)
+	(junction
+		(at 87.63 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0346d3e4-1fe7-47c3-abbe-c10b932bece5")
+	)
+	(junction
+		(at 148.59 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "044387b6-6e30-41b0-860e-b3e5be1508e4")
+	)
+	(junction
+		(at 87.63 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06340bba-4f87-4984-b690-7e396be47c10")
+	)
+	(junction
+		(at 148.59 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0aefe76f-8a58-4fba-bd19-f173a6abff72")
+	)
+	(junction
+		(at 118.11 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "107e37e1-479e-41a6-9493-7420aea687ec")
+	)
+	(junction
+		(at 133.35 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "122a5195-d65f-4f8b-b55c-f6eae034b31f")
+	)
+	(junction
+		(at 72.39 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "137df99e-6bc3-4c9a-9086-774c696e39d3")
+	)
+	(junction
+		(at 133.35 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "169916ad-a431-4afa-a087-88faba32e5df")
+	)
+	(junction
+		(at 118.11 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a894c98-1711-46a0-9ab5-963810cc0cb8")
+	)
+	(junction
+		(at 133.35 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ac9d53b-352e-4b01-84c5-2f9413080444")
+	)
+	(junction
+		(at 41.91 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1bf75571-8fdb-465d-8e17-f8997d98986a")
+	)
+	(junction
+		(at 133.35 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21ad1c0e-2c4d-4efa-9809-b491b575f976")
+	)
+	(junction
+		(at 148.59 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23bdc45b-514b-47eb-b9f9-70432a3671be")
+	)
+	(junction
+		(at 118.11 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24b848d0-554f-443e-b055-2e7791c0fe0f")
+	)
+	(junction
+		(at 87.63 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24d66753-82bd-4d8b-aaed-16d4457c7533")
+	)
+	(junction
+		(at 118.11 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "251a3c93-37bc-4c51-ab26-99bcbabc6da5")
+	)
+	(junction
+		(at 26.67 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "29d37c21-930c-4ae2-833d-62205aace97f")
+	)
+	(junction
+		(at 26.67 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c17d4b9-b053-4777-ac95-4a7aea88ef8c")
+	)
+	(junction
+		(at 72.39 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2eb6b20b-3756-4c9b-9955-5ce67217250e")
+	)
+	(junction
+		(at 26.67 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "361ac939-2d52-4e0d-a191-d93685835e97")
+	)
+	(junction
+		(at 118.11 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f9aff51-f378-4f85-a167-dcee1b4ea7be")
+	)
+	(junction
+		(at 41.91 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "400c8dbf-2bab-45a1-b50e-b2f03e144b3f")
+	)
+	(junction
+		(at 72.39 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40c958be-ae56-4bd4-a24e-afa7d3899fd8")
+	)
+	(junction
+		(at 148.59 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "418c115e-895a-4ca6-b2e1-75dc7aa48963")
+	)
+	(junction
+		(at 72.39 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43f05fba-4e5b-495e-b21c-656ecb03a621")
+	)
+	(junction
+		(at 133.35 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4519b3d3-617e-4118-bb05-16e20c81b8be")
+	)
+	(junction
+		(at 133.35 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4633f1b3-5de1-4cd3-bc2f-d9be0019f166")
+	)
+	(junction
+		(at 41.91 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "46968db2-78d6-472c-b0e5-b7019e91b4ad")
+	)
+	(junction
+		(at 148.59 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4738e9c6-c513-47a6-bd61-f38bbd5a4f3c")
+	)
+	(junction
+		(at 57.15 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "474b5f9e-b921-47da-b80c-92792c35a6d0")
+	)
+	(junction
+		(at 72.39 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a2afcf1-1433-4df6-84f2-0a711c531263")
+	)
+	(junction
+		(at 102.87 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b1cac5d-6e2a-41cd-a196-864a2ac19963")
+	)
+	(junction
+		(at 102.87 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4c7f2b40-d645-4dcf-995e-169ae16a833c")
+	)
+	(junction
+		(at 118.11 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ca514c1-8aba-4d3f-ad1d-9b41d96c90b4")
+	)
+	(junction
+		(at 148.59 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ec146fb-5080-4328-833f-8362b1cf4728")
+	)
+	(junction
+		(at 133.35 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4edc9a1e-8bc8-425a-a986-384a23f423fa")
+	)
+	(junction
+		(at 41.91 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "57c38052-53ab-4c0c-b93a-f1751049e178")
+	)
+	(junction
+		(at 133.35 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a65c95c-caf1-4166-8c20-f195be0aab25")
+	)
+	(junction
+		(at 57.15 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "618cf625-0bcc-4e89-abea-dcaf55258d53")
+	)
+	(junction
+		(at 87.63 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "656e78ee-050e-40a2-894d-3157ac2c397a")
+	)
+	(junction
+		(at 148.59 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "658f9d9b-0df8-460c-865c-c47ddc62558b")
+	)
+	(junction
+		(at 57.15 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66928d1f-2d97-4d71-a32e-7a9fac328ae2")
+	)
+	(junction
+		(at 102.87 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6693e5e9-5cae-4e37-ac14-12923efa6dbe")
+	)
+	(junction
+		(at 102.87 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69d97e44-1507-406e-a2ac-5cbde86fc7ed")
+	)
+	(junction
+		(at 72.39 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c599494-bd25-4a82-a324-f90e84a7a134")
+	)
+	(junction
+		(at 102.87 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6cae29c9-8362-467e-be13-bc132d810d21")
+	)
+	(junction
+		(at 57.15 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6cc8701c-74fa-491e-a456-d383f8de0996")
+	)
+	(junction
+		(at 72.39 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d1b7ca3-4017-496c-8ecb-3baaecb68309")
+	)
+	(junction
+		(at 57.15 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6f8ed2c9-8c0f-4ba7-a0cc-b5533d687ba8")
+	)
+	(junction
+		(at 87.63 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7588a605-cdd6-4cc7-a9f3-a86c5fa39ac6")
+	)
+	(junction
+		(at 133.35 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75f27b92-ce1f-407b-ba7d-0c11928a16db")
+	)
+	(junction
+		(at 57.15 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76fd8030-b0c7-4056-92b0-b9320f34d669")
+	)
+	(junction
+		(at 57.15 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a6fc0b7-deac-4714-a5bd-c68f4d560f9b")
+	)
+	(junction
+		(at 102.87 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7be800d8-fff1-48d8-b69f-e1586e71c284")
+	)
+	(junction
+		(at 72.39 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81a22982-d41f-4ba7-ac91-34a932528e9f")
+	)
+	(junction
+		(at 41.91 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84a480eb-0042-4ede-a8ad-46d7711ea673")
+	)
+	(junction
+		(at 26.67 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8694f591-6efa-4b66-9ac1-85e10a3307d5")
+	)
+	(junction
+		(at 72.39 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8bd4e339-f47a-4f97-934e-a2d1bee5cdf2")
+	)
+	(junction
+		(at 148.59 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f03ec85-0977-47ab-9a6e-75e44a79ba4f")
+	)
+	(junction
+		(at 26.67 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "916fcaf8-9388-43ea-b953-17768704c53c")
+	)
+	(junction
+		(at 72.39 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91df3b07-7384-461c-92bd-7b3516783f08")
+	)
+	(junction
+		(at 41.91 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9333b318-ae12-4fb9-841a-d44586e8d19a")
+	)
+	(junction
+		(at 102.87 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93712d65-7581-4659-a991-df3822076ff6")
+	)
+	(junction
+		(at 148.59 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95e16680-2212-4c6d-82a8-20a6aa584650")
+	)
+	(junction
+		(at 133.35 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e333551-a260-4942-b85b-b90c5cb3bcc7")
+	)
+	(junction
+		(at 26.67 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4ea5784-38c9-44f8-b540-c01e7ca6db09")
+	)
+	(junction
+		(at 26.67 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a54648f0-ab8e-4369-8d3d-9385945b8b05")
+	)
+	(junction
+		(at 26.67 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b38d5d01-81f5-4054-955d-0f7381e209ff")
+	)
+	(junction
+		(at 41.91 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb893021-5ed0-4bc9-bffe-087c2367e32a")
+	)
+	(junction
+		(at 87.63 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c17cca75-5ddd-4e82-9eb8-5380eeaa862c")
+	)
+	(junction
+		(at 57.15 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4df83d7-6baa-421c-89f2-aabe8ac74db9")
+	)
+	(junction
+		(at 41.91 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c7c9133d-0b3e-4f21-968b-f7ef8ba8ac5c")
+	)
+	(junction
+		(at 26.67 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c819ec0e-f295-4355-954c-398da9f627d1")
+	)
+	(junction
+		(at 87.63 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc688210-ba67-4223-ac85-d41864307d89")
+	)
+	(junction
+		(at 118.11 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d08028db-4f77-4658-9842-3347d9526091")
+	)
+	(junction
+		(at 72.39 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d19dc5db-7e8e-4f7d-9300-2738314e092c")
+	)
+	(junction
+		(at 102.87 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5f0989a-9b8a-442e-9b62-6909367d36e0")
+	)
+	(junction
+		(at 41.91 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d87504b1-4a37-4b90-ad4f-f6167c5ae4a0")
+	)
+	(junction
+		(at 102.87 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc11bab1-52fd-4e95-b09a-1f721d5fe7d3")
+	)
+	(junction
+		(at 26.67 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1135acd-d8b0-4772-9efa-79b38028c6fb")
+	)
+	(junction
+		(at 26.67 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e29f01d6-43da-447a-aa6d-2d64815e1eb8")
+	)
+	(junction
+		(at 57.15 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e38a9348-9e36-433b-93ac-c665386b3dfe")
+	)
+	(junction
+		(at 118.11 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5a17f62-ab75-4386-9eb0-a2c6960dd9f0")
+	)
+	(junction
+		(at 57.15 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9c76091-d89d-4443-a530-40ef4fdbdc3d")
+	)
+	(junction
+		(at 87.63 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ecb12fa2-522b-4363-9896-af1f950f5a59")
+	)
+	(junction
+		(at 57.15 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "edb1fdd5-15a9-4eb9-b542-d09e28ad2079")
+	)
+	(junction
+		(at 148.59 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee1fa57b-b3c4-400d-942a-f799bd54de10")
+	)
+	(junction
+		(at 72.39 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f212cfd3-3615-45d5-a4a0-11d75e129e56")
+	)
+	(junction
+		(at 87.63 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5022da2-d130-4032-a901-aac633057326")
+	)
+	(junction
+		(at 41.91 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7f0f1fb-77a4-4b3f-8103-2d169eacfc6b")
+	)
+	(junction
+		(at 26.67 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f85fb1b7-b097-4587-bf07-3103b4dcf4c8")
+	)
+	(junction
+		(at 57.15 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa7fb44c-5e51-48ab-b0eb-0e81eea6ce8e")
+	)
+	(junction
+		(at 41.91 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "faab7642-ac88-4cdb-8f33-b94762b0b46a")
+	)
+	(junction
+		(at 102.87 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fdc9a75a-56d4-4813-893b-3b5104f98526")
+	)
+	(junction
+		(at 118.11 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe36b3ae-e07c-42ce-bc0b-6a8be4160385")
+	)
+	(junction
+		(at 118.11 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ffe207e4-e507-4422-bd1e-5c7e8c5e5b81")
+	)
+	(wire
+		(pts
+			(xy 57.15 97.79) (xy 72.39 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "008a56ee-ff76-487c-86c4-63f5bf936f6a")
+	)
+	(wire
+		(pts
+			(xy 19.05 74.93) (xy 19.05 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "034e5eab-e1a7-41d2-bbae-6f8255c1cd23")
+	)
+	(wire
+		(pts
+			(xy 102.87 21.59) (xy 118.11 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05b6d682-3b36-4e26-80f6-e870a19d719e")
+	)
+	(wire
+		(pts
+			(xy 148.59 36.83) (xy 163.83 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07cafe53-958e-485d-894c-82731564305a")
+	)
+	(wire
+		(pts
+			(xy 171.45 29.21) (xy 171.45 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08f7ab08-40b8-4979-a049-dc8990aef8ca")
+	)
+	(wire
+		(pts
+			(xy 87.63 128.27) (xy 102.87 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a0be3e8-8565-41d4-b6e3-921ff480b07d")
+	)
+	(wire
+		(pts
+			(xy 118.11 36.83) (xy 133.35 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c5e4580-4ab0-4c89-be83-01437b3d5788")
+	)
+	(wire
+		(pts
+			(xy 133.35 52.07) (xy 148.59 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "143926be-59ed-4afe-a678-6e989fd00a02")
+	)
+	(wire
+		(pts
+			(xy 133.35 113.03) (xy 148.59 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18296a6d-2f9b-44b1-b13c-81c1b0e60134")
+	)
+	(wire
+		(pts
+			(xy 41.91 97.79) (xy 57.15 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19b7f87a-47c3-4b29-a663-b5cb4b9c405a")
+	)
+	(wire
+		(pts
+			(xy 57.15 21.59) (xy 72.39 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dead7dc-a81d-4e23-9c5f-5204d399c1e1")
+	)
+	(wire
+		(pts
+			(xy 26.67 173.99) (xy 41.91 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e272827-b84d-4c71-9ac3-d43eafdde827")
+	)
+	(wire
+		(pts
+			(xy 41.91 173.99) (xy 57.15 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23bf0b4f-ca21-4926-a4df-0ad250503e0b")
+	)
+	(wire
+		(pts
+			(xy 118.11 97.79) (xy 133.35 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24e72135-2f6a-4f94-baaa-a273402ea6ef")
+	)
+	(wire
+		(pts
+			(xy 102.87 143.51) (xy 118.11 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26a15b1d-1b16-4c8f-8be0-0eed49882680")
+	)
+	(wire
+		(pts
+			(xy 148.59 67.31) (xy 163.83 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27be8b80-c719-4f62-aae9-70be24a01df1")
+	)
+	(wire
+		(pts
+			(xy 26.67 158.75) (xy 41.91 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28339d68-c759-485b-b34d-c0b4b3c6d43e")
+	)
+	(wire
+		(pts
+			(xy 148.59 21.59) (xy 163.83 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a11f1a4-0783-456d-9354-ef3f6945fb26")
+	)
+	(wire
+		(pts
+			(xy 72.39 128.27) (xy 87.63 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a68723d-18b3-4dd6-8055-c864312119be")
+	)
+	(wire
+		(pts
+			(xy 133.35 143.51) (xy 148.59 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d94aee7-6d4c-4f39-a77e-90c0af7ad586")
+	)
+	(wire
+		(pts
+			(xy 118.11 21.59) (xy 133.35 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e3d1dae-fc69-4e4b-9228-c4ffd1ef53c8")
+	)
+	(wire
+		(pts
+			(xy 87.63 52.07) (xy 102.87 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e9d1048-5c87-4cf6-a68c-4a0bf0433dd0")
+	)
+	(wire
+		(pts
+			(xy 148.59 97.79) (xy 163.83 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fe2b40b-a094-48e8-b57c-99d90f9c9c3d")
+	)
+	(wire
+		(pts
+			(xy 102.87 52.07) (xy 118.11 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "313ebacb-4a15-4ea0-9617-659931ab2271")
+	)
+	(wire
+		(pts
+			(xy 26.67 97.79) (xy 41.91 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33737d98-6daa-47b8-bab1-baa3399868c6")
+	)
+	(wire
+		(pts
+			(xy 41.91 52.07) (xy 57.15 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a273509-80fa-4b63-bee1-8d4f1bc04d7e")
+	)
+	(wire
+		(pts
+			(xy 102.87 67.31) (xy 118.11 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ce9fdf2-4b02-4205-b3c1-378e74f9dc89")
+	)
+	(polyline
+		(pts
+			(xy 13.97 195.58) (xy 172.72 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e474853-89e5-4ecb-aec4-c6d808cf5efd")
+	)
+	(polyline
+		(pts
+			(xy 13.97 45.72) (xy 13.97 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "404c661d-f64a-4c0c-849a-c28d0dee9043")
+	)
+	(wire
+		(pts
+			(xy 57.15 173.99) (xy 72.39 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "414921f0-e84c-4377-9e34-60b8f8ded2db")
+	)
+	(wire
+		(pts
+			(xy 72.39 189.23) (xy 87.63 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41cc23ec-b824-42e1-834e-cbda9ecc2ad5")
+	)
+	(wire
+		(pts
+			(xy 57.15 67.31) (xy 72.39 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44fd70fa-3221-49b5-8140-2c5201ea2059")
+	)
+	(wire
+		(pts
+			(xy 118.11 113.03) (xy 133.35 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45d726e1-e575-4837-a3db-6a1fc0ac8e76")
+	)
+	(wire
+		(pts
+			(xy 72.39 82.55) (xy 87.63 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c295e1f-fd48-4ffa-a0b4-7591cfd97660")
+	)
+	(wire
+		(pts
+			(xy 41.91 189.23) (xy 57.15 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fbe028d-162c-4997-9d45-7cdfb9414766")
+	)
+	(wire
+		(pts
+			(xy 26.67 113.03) (xy 41.91 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50320ef4-950c-445b-8355-7067872c85a8")
+	)
+	(wire
+		(pts
+			(xy 171.45 135.89) (xy 19.05 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52d95860-b26e-430f-8319-44bfd44cb8c8")
+	)
+	(wire
+		(pts
+			(xy 57.15 128.27) (xy 72.39 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53c03b26-5301-4867-bd65-8118cee05bb1")
+	)
+	(wire
+		(pts
+			(xy 118.11 158.75) (xy 133.35 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bdebfae-842d-4f8a-9428-73cf44018494")
+	)
+	(wire
+		(pts
+			(xy 41.91 158.75) (xy 57.15 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5beb29ff-c13e-4ed9-a184-4c5e87330135")
+	)
+	(wire
+		(pts
+			(xy 19.05 105.41) (xy 19.05 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c463d52-d3e0-4e13-935b-2d148aa00ab9")
+	)
+	(wire
+		(pts
+			(xy 72.39 173.99) (xy 87.63 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cf9a9c7-377e-4e94-ae3d-5274555124c1")
+	)
+	(wire
+		(pts
+			(xy 87.63 158.75) (xy 102.87 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6005ebed-704a-4983-9706-72883da52bca")
+	)
+	(wire
+		(pts
+			(xy 87.63 21.59) (xy 102.87 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60063d60-bbde-420e-8286-2a8d563552d0")
+	)
+	(polyline
+		(pts
+			(xy 172.72 15.24) (xy 172.72 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "622f66d7-5f43-4ed0-a735-34e09cbb04fe")
+	)
+	(wire
+		(pts
+			(xy 57.15 36.83) (xy 72.39 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63226918-4314-481c-888a-7620cca7c266")
+	)
+	(wire
+		(pts
+			(xy 133.35 158.75) (xy 148.59 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64628843-4a70-432d-882e-d37c38a89cb3")
+	)
+	(wire
+		(pts
+			(xy 171.45 105.41) (xy 19.05 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6762f7f3-43a3-4397-bc3e-8fc7f06db84e")
+	)
+	(wire
+		(pts
+			(xy 57.15 113.03) (xy 72.39 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68f0bd4b-fb5b-45bf-b24c-d95b2dbbd604")
+	)
+	(wire
+		(pts
+			(xy 102.87 158.75) (xy 118.11 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c99f32a-f1f7-48e7-b6f3-41b0ec0bff1e")
+	)
+	(wire
+		(pts
+			(xy 171.45 44.45) (xy 19.05 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e195322-6ca1-4130-b3cd-8a46c0de7758")
+	)
+	(wire
+		(pts
+			(xy 171.45 120.65) (xy 171.45 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f80dfda-6254-42b8-b7a3-8776c8cd5c4e")
+	)
+	(wire
+		(pts
+			(xy 102.87 82.55) (xy 118.11 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7028ea2e-470c-4083-b063-2a94574197c8")
+	)
+	(wire
+		(pts
+			(xy 57.15 189.23) (xy 72.39 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75e784e2-9efd-4f43-be80-1874bf2c3a35")
+	)
+	(polyline
+		(pts
+			(xy 13.97 15.24) (xy 13.97 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77a0ff16-82bf-4561-8894-8e290e0cd104")
+	)
+	(wire
+		(pts
+			(xy 41.91 21.59) (xy 57.15 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78495bb4-87d4-495f-84d5-9a8211d4d7c8")
+	)
+	(wire
+		(pts
+			(xy 19.05 44.45) (xy 19.05 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78c22c87-6be8-44be-a8cd-7674ac797e5d")
+	)
+	(wire
+		(pts
+			(xy 72.39 113.03) (xy 87.63 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a7d2248-1690-4a1b-a094-9f8380892cff")
+	)
+	(wire
+		(pts
+			(xy 148.59 143.51) (xy 163.83 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7aeb56f1-b930-48a8-93da-90976522a66f")
+	)
+	(wire
+		(pts
+			(xy 87.63 143.51) (xy 102.87 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b26f7d6-38c3-45e0-b33e-e7b42c1f7695")
+	)
+	(wire
+		(pts
+			(xy 57.15 52.07) (xy 72.39 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cad7341-498c-4016-990c-b84525cdd1b1")
+	)
+	(wire
+		(pts
+			(xy 171.45 90.17) (xy 171.45 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e9870c8-1f42-4d56-8c20-fd82760237bb")
+	)
+	(wire
+		(pts
+			(xy 26.67 82.55) (xy 41.91 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86f24bf4-a18f-4df9-8735-067298b106a6")
+	)
+	(wire
+		(pts
+			(xy 171.45 151.13) (xy 171.45 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "887e4e49-3c80-427f-9f89-97bd802ee70c")
+	)
+	(wire
+		(pts
+			(xy 171.45 166.37) (xy 19.05 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aaa8829-ce73-471f-a4ab-3d9114a6c385")
+	)
+	(wire
+		(pts
+			(xy 171.45 74.93) (xy 19.05 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "908f6d8a-4f17-45a3-92b0-440f0eaf5e7a")
+	)
+	(wire
+		(pts
+			(xy 72.39 67.31) (xy 87.63 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "919180b2-08a3-40d4-813e-9c3ad0a4b107")
+	)
+	(wire
+		(pts
+			(xy 133.35 67.31) (xy 148.59 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91ec592a-13b8-40d5-816e-7cb7791a25b7")
+	)
+	(wire
+		(pts
+			(xy 26.67 36.83) (xy 41.91 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9361c79b-40bd-4d93-8430-94b600745c03")
+	)
+	(wire
+		(pts
+			(xy 41.91 143.51) (xy 57.15 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99115240-0208-44db-8301-7dedf7eba83d")
+	)
+	(wire
+		(pts
+			(xy 19.05 135.89) (xy 19.05 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d3b1819-dd26-4f38-9362-b0646f918153")
+	)
+	(wire
+		(pts
+			(xy 41.91 67.31) (xy 57.15 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d716fc7-5ace-4963-818b-0f30a2b0ea38")
+	)
+	(wire
+		(pts
+			(xy 118.11 67.31) (xy 133.35 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e462e8c-6f74-42c4-96ff-648c43ceb5ca")
+	)
+	(wire
+		(pts
+			(xy 133.35 21.59) (xy 148.59 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fad9fce-750d-4707-b941-8efbd12068cb")
+	)
+	(wire
+		(pts
+			(xy 87.63 67.31) (xy 102.87 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a33fbbfc-4663-4627-99e3-aa9ffa187498")
+	)
+	(wire
+		(pts
+			(xy 41.91 36.83) (xy 57.15 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7245ccb-a724-446b-90d2-dd322a893395")
+	)
+	(wire
+		(pts
+			(xy 102.87 36.83) (xy 118.11 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a744d072-c8c2-49c1-8c02-1eda49fe06cd")
+	)
+	(wire
+		(pts
+			(xy 148.59 158.75) (xy 163.83 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8c175a7-aeb4-4122-879d-7b32d981bf65")
+	)
+	(wire
+		(pts
+			(xy 26.67 128.27) (xy 41.91 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9feba8d-0d87-4f66-a90f-69c38adab077")
+	)
+	(wire
+		(pts
+			(xy 26.67 189.23) (xy 41.91 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab69d62e-d23c-4516-a669-40457c5b04a0")
+	)
+	(wire
+		(pts
+			(xy 118.11 143.51) (xy 133.35 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abcbedc0-1b29-4f00-b8a8-3fd33b2010e4")
+	)
+	(wire
+		(pts
+			(xy 118.11 52.07) (xy 133.35 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac8e4a75-205c-4d5d-88c3-a3391a174be5")
+	)
+	(wire
+		(pts
+			(xy 72.39 36.83) (xy 87.63 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ace13bdb-9d55-4192-bca5-07a35ace4908")
+	)
+	(wire
+		(pts
+			(xy 87.63 36.83) (xy 102.87 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aea1da32-2bde-455a-a603-25c735949022")
+	)
+	(wire
+		(pts
+			(xy 133.35 82.55) (xy 148.59 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6117bb7-8992-4a2e-b4bd-078db290f051")
+	)
+	(wire
+		(pts
+			(xy 118.11 128.27) (xy 133.35 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b92a38c4-9c8c-45e5-a236-609ca762088a")
+	)
+	(wire
+		(pts
+			(xy 72.39 97.79) (xy 87.63 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c019d62f-1d27-4f64-a32e-86d8c7773872")
+	)
+	(polyline
+		(pts
+			(xy 13.97 15.24) (xy 172.72 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2208dbe-3bd7-4f8f-98d7-ed48af0bce05")
+	)
+	(wire
+		(pts
+			(xy 26.67 143.51) (xy 41.91 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7e52933-1422-4d0d-b585-05e4955afbfd")
+	)
+	(wire
+		(pts
+			(xy 87.63 113.03) (xy 102.87 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9e71ac5-a468-43e7-bd3b-e5cf3812ba0e")
+	)
+	(wire
+		(pts
+			(xy 57.15 158.75) (xy 72.39 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb8d7c9d-d018-4379-9eb8-ab50e3adb86a")
+	)
+	(wire
+		(pts
+			(xy 41.91 82.55) (xy 57.15 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfe3a7f8-24a6-46e2-9cf2-8f19fde10ca2")
+	)
+	(wire
+		(pts
+			(xy 148.59 128.27) (xy 163.83 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0e26484-11bd-4416-b8fa-521023d69639")
+	)
+	(wire
+		(pts
+			(xy 72.39 21.59) (xy 87.63 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d14926db-78d8-485f-892b-8c6f7ed1001a")
+	)
+	(wire
+		(pts
+			(xy 133.35 128.27) (xy 148.59 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d40d0768-df94-45bf-9387-e99d715ed458")
+	)
+	(wire
+		(pts
+			(xy 41.91 113.03) (xy 57.15 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4280775-e024-4df9-9949-4292fe2fddd5")
+	)
+	(wire
+		(pts
+			(xy 102.87 97.79) (xy 118.11 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d488e27b-2143-48d0-b58d-051d9d957f9b")
+	)
+	(wire
+		(pts
+			(xy 148.59 82.55) (xy 163.83 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d627b606-a42a-4d43-8e65-bf5ad83cb51f")
+	)
+	(wire
+		(pts
+			(xy 87.63 97.79) (xy 102.87 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7c020f5-1808-4e0c-9404-f7478f01bf73")
+	)
+	(wire
+		(pts
+			(xy 19.05 166.37) (xy 19.05 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9cc48da-55d0-4e1d-9fd5-03d2624e67ac")
+	)
+	(wire
+		(pts
+			(xy 26.67 67.31) (xy 41.91 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dedc4271-6bf2-42f3-b7e3-e53c2b7904de")
+	)
+	(wire
+		(pts
+			(xy 133.35 97.79) (xy 148.59 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dff385d8-ee4d-4d89-9652-18bd8ff037a8")
+	)
+	(wire
+		(pts
+			(xy 72.39 143.51) (xy 87.63 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e15fd9fb-b82e-4ff7-ae0b-dedac0f07208")
+	)
+	(wire
+		(pts
+			(xy 57.15 82.55) (xy 72.39 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e399c720-44b4-4222-8b00-50d1caf7fb46")
+	)
+	(wire
+		(pts
+			(xy 118.11 82.55) (xy 133.35 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e54545b1-be32-425d-b633-1d438a26eec2")
+	)
+	(wire
+		(pts
+			(xy 26.67 21.59) (xy 41.91 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e553e62b-b059-47ec-b73e-b8511dfbedce")
+	)
+	(wire
+		(pts
+			(xy 72.39 158.75) (xy 87.63 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6f65950-ac3d-4bc2-b08c-6ae835018ddc")
+	)
+	(wire
+		(pts
+			(xy 102.87 113.03) (xy 118.11 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e70652cb-6c79-4e0d-84c3-68ece95e01da")
+	)
+	(wire
+		(pts
+			(xy 41.91 128.27) (xy 57.15 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8bf074a-c591-434f-8dc4-63c765d4a488")
+	)
+	(wire
+		(pts
+			(xy 171.45 59.69) (xy 171.45 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea4af5cf-a90a-450f-b533-2d607c8b7400")
+	)
+	(wire
+		(pts
+			(xy 148.59 113.03) (xy 163.83 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb49220c-2ff2-451c-83c6-4b1e9f86c8f7")
+	)
+	(wire
+		(pts
+			(xy 72.39 52.07) (xy 87.63 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecba1bb2-afd1-475d-8275-0403ae329c48")
+	)
+	(wire
+		(pts
+			(xy 26.67 52.07) (xy 41.91 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed9b761f-75f1-4be9-8349-7bc1ffeacdd6")
+	)
+	(wire
+		(pts
+			(xy 87.63 82.55) (xy 102.87 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f232d64c-89ba-4da0-bb29-c1b69430569f")
+	)
+	(wire
+		(pts
+			(xy 148.59 52.07) (xy 163.83 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5225e3a-e6c5-4a13-b414-68df9aaca2e9")
+	)
+	(wire
+		(pts
+			(xy 133.35 36.83) (xy 148.59 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc2e68fc-9855-408e-9a1d-9aedfdc7582f")
+	)
+	(wire
+		(pts
+			(xy 57.15 143.51) (xy 72.39 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc945266-dcbc-471f-b81b-4b6ec06f4688")
+	)
+	(wire
+		(pts
+			(xy 102.87 128.27) (xy 118.11 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff598b46-37eb-4972-a3ce-2edff8330468")
+	)
+	(hierarchical_label "DOUT"
+		(shape input)
+		(at 95.25 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a2e9db68-c349-4e83-9228-59fb66797844")
+	)
+	(hierarchical_label "DIN"
+		(shape input)
+		(at 19.05 29.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a85850ef-747b-4c21-81c4-d82ecf6f2b55")
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 102.87 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "03816a2e-17ce-4280-8eb8-97ddb7594e1e")
+		(property "Reference" "D5"
+			(at 106.934 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 114.3 25.3298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 104.14 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 105.41 38.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 102.87 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8d790dee-267e-4159-b71a-67bde3e21e49")
+		)
+		(pin "4"
+			(uuid "369d69fe-ead8-42df-973d-c62f58d30320")
+		)
+		(pin "2"
+			(uuid "26e3a892-5739-48fd-afb7-d4372b8ad049")
+		)
+		(pin "3"
+			(uuid "6bcc5a49-ab66-45d9-8147-9887fb1eddb0")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 87.63 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "06077efe-3203-42dd-856e-00dcfb77d0f0")
+		(property "Reference" "D24"
+			(at 91.694 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 99.06 86.2898 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 88.9 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 90.17 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 87.63 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 87.63 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ba187d11-5696-48e1-bb5a-0843f969ef16")
+		)
+		(pin "4"
+			(uuid "dba32310-3494-4e83-a900-1f1965339d31")
+		)
+		(pin "2"
+			(uuid "13392696-f193-48bf-b0af-c4c8519bf9b2")
+		)
+		(pin "3"
+			(uuid "284220fb-f55f-4ce8-99c6-7671dd8a24fb")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 87.63 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "06f7ba52-f678-4071-a505-47560de4b9d9")
+		(property "Reference" "D14"
+			(at 91.694 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 99.06 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 88.9 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 90.17 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 87.63 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 87.63 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3a3c72e1-c057-45bb-9456-212fb553415e")
+		)
+		(pin "4"
+			(uuid "5091085a-f378-4f2a-92a2-e4a8f6945b92")
+		)
+		(pin "2"
+			(uuid "60f6f022-8001-4816-aa6a-a365d8120ff7")
+		)
+		(pin "3"
+			(uuid "77a9fd9d-6612-4163-bc64-489c2236aad9")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 26.67 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a3d0c38-1d44-43b5-b206-74b5ae08f610")
+		(property "Reference" "#PWR012"
+			(at 26.67 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 26.67 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 26.67 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fa67d48f-c15a-45fa-9e4e-aea7be573542")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 87.63 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "182ff7df-8293-4d80-a7cb-315eb300665c")
+		(property "Reference" "D54"
+			(at 91.694 175.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 99.06 177.7298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 88.9 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 90.17 191.135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 87.63 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 87.63 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0b1edb1b-cf4d-490c-8f08-68408e4afe9c")
+		)
+		(pin "4"
+			(uuid "be5971fd-3615-4937-a433-175cc3c3a522")
+		)
+		(pin "2"
+			(uuid "7ac0f830-29a2-4914-ace8-87b218390381")
+		)
+		(pin "3"
+			(uuid "1b68d98c-319d-47f9-92b1-6dfa91df0168")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 118.11 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "19e0517a-d6c2-40e1-a885-555c84f891e3")
+		(property "Reference" "D16"
+			(at 122.174 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 129.54 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 119.38 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 120.65 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 118.11 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 118.11 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5fdaa447-b507-4a40-b49c-9b5392eda827")
+		)
+		(pin "4"
+			(uuid "05f632a2-3f41-47c7-89b6-714fb8833792")
+		)
+		(pin "2"
+			(uuid "df5f286d-efc7-41f4-acc2-df0f6e64c979")
+		)
+		(pin "3"
+			(uuid "2b0ac55b-d718-4ffa-a593-2f949779fa67")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 72.39 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1b0d7f5c-2e91-4ab0-a9ef-838c309ff82d")
+		(property "Reference" "D13"
+			(at 76.454 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 83.82 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 73.66 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 74.93 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 72.39 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 72.39 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e62070a5-e7f0-45e5-85bf-0a17960eb5c5")
+		)
+		(pin "4"
+			(uuid "9d04e0d8-c344-491f-8275-fe4d34e2357c")
+		)
+		(pin "2"
+			(uuid "02b778eb-12f8-46c7-a627-a61ffd197db4")
+		)
+		(pin "3"
+			(uuid "367383ba-f990-4a0d-9c4c-ca7e092a7a4f")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 118.11 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1f105c05-3de7-4e74-bd00-c76768c2c740")
+		(property "Reference" "D46"
+			(at 122.174 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 129.54 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 119.38 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 120.65 160.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 118.11 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 118.11 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "21cc10c0-f28b-441b-99a5-c2bfac0c3c1b")
+		)
+		(pin "4"
+			(uuid "f45148fc-a019-4d40-82d1-c172f6522246")
+		)
+		(pin "2"
+			(uuid "02e6c949-3458-480e-9ed3-973f476ef1f6")
+		)
+		(pin "3"
+			(uuid "5e742cf2-74c2-4c0d-bb09-7dca75b17c2d")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 26.67 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "237b45ab-80b9-4b50-a923-8fdc59dfc5c2")
+		(property "Reference" "D0"
+			(at 30.734 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 38.1 25.3298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 27.94 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 29.21 38.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 26.67 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 26.67 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fe608348-37c3-4a8d-94fb-9a11234e2a9d")
+		)
+		(pin "4"
+			(uuid "fd1904a2-cd38-40fa-abf4-5d6ad999c4ce")
+		)
+		(pin "2"
+			(uuid "1c122f08-72ec-4cf0-9177-007a5b9fa388")
+		)
+		(pin "3"
+			(uuid "ca4d087d-6377-4170-8550-59ff028236a7")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D0")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 133.35 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2610e9e0-f332-40b5-aa20-934f4f537cca")
+		(property "Reference" "D7"
+			(at 137.414 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 144.78 25.3298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 134.62 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 135.89 38.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 133.35 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 133.35 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fd6772fc-ad1f-4881-9050-406a51446016")
+		)
+		(pin "4"
+			(uuid "75bdc607-0efd-4fb5-b092-88005e3b6eda")
+		)
+		(pin "2"
+			(uuid "dc306fb2-0a52-40be-bc72-f1225d70987f")
+		)
+		(pin "3"
+			(uuid "060207f5-aa67-486c-9dc9-8bb0bbe92955")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 26.67 143.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27dff129-3f5b-4245-97a7-6d75b5eb7d41")
+		(property "Reference" "#PWR011"
+			(at 26.67 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 26.67 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 26.67 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "39d30784-f4f2-4ccb-8ea5-0c0a9013ab05")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 133.35 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2972b0f4-2518-4a6f-ad8b-407a5335febf")
+		(property "Reference" "D37"
+			(at 137.414 114.046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 144.78 116.7698 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 134.62 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 135.89 130.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 133.35 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 133.35 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c81e80cb-deca-4668-b38e-ee6b7185386d")
+		)
+		(pin "4"
+			(uuid "fbd0531b-de9b-46ec-85ad-f70c3ae23423")
+		)
+		(pin "2"
+			(uuid "aa75d265-431e-49d2-8644-3cc3053c8c70")
+		)
+		(pin "3"
+			(uuid "f0593246-50e4-41c9-8382-12148a1e6818")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 87.63 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2a4d9382-de92-442d-8946-222f3401ec92")
+		(property "Reference" "D4"
+			(at 91.694 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 99.06 25.3298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 88.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 90.17 38.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 87.63 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 87.63 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4d1904dc-9b8c-4c6c-ba7c-1ae8b95ad452")
+		)
+		(pin "4"
+			(uuid "3ad5f2f2-95e6-466a-8f8b-c5b9faff7522")
+		)
+		(pin "2"
+			(uuid "be7da3f1-74dc-49dc-8437-49d5adcceef6")
+		)
+		(pin "3"
+			(uuid "1ba154cf-b976-45d7-a37d-8b989e8a2af9")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 26.67 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "31d8294d-e712-45f0-8f67-1e91df3ffcfc")
+		(property "Reference" "D50"
+			(at 30.734 175.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 38.1 177.7298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 27.94 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 29.21 191.135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 26.67 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 26.67 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c5e522cb-45fe-4019-a8dd-fab361220266")
+		)
+		(pin "4"
+			(uuid "71983958-5206-4822-8027-99e4b2b371b1")
+		)
+		(pin "2"
+			(uuid "226f0d98-cf88-46fa-97bc-a55787fc7d3d")
+		)
+		(pin "3"
+			(uuid "b3b27113-26cc-4ded-b204-eb83942f7f0c")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 57.15 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "34d85225-17cc-415b-87dc-a508a2108685")
+		(property "Reference" "D2"
+			(at 61.214 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 68.58 25.3298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 58.42 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 59.69 38.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 57.15 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 57.15 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "858f716d-2bae-43db-8348-3184b20f721f")
+		)
+		(pin "4"
+			(uuid "4a722820-898e-452e-8ece-b79214b66341")
+		)
+		(pin "2"
+			(uuid "020c89d0-8781-4ddc-b5cc-94b25606146d")
+		)
+		(pin "3"
+			(uuid "fcbf2524-c40d-401f-9038-73cece2de1f4")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 102.87 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "34fe5086-a06b-4f80-ab4f-b52d04afb884")
+		(property "Reference" "D25"
+			(at 106.934 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 114.3 86.2898 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 104.14 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 105.41 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 102.87 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9fbdc080-2c73-44ca-bf47-c32455868784")
+		)
+		(pin "4"
+			(uuid "72eddb05-4c2a-48b0-8afe-68d0830a5103")
+		)
+		(pin "2"
+			(uuid "845a94b7-527b-4dad-8fd7-0e10e7f81da7")
+		)
+		(pin "3"
+			(uuid "e4595008-d1b5-432b-b94e-9a2c7249289c")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 148.59 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3fceefa4-6049-417b-9062-ef971d198f06")
+		(property "Reference" "D8"
+			(at 152.654 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 160.02 25.3298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 149.86 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 151.13 38.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 148.59 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 148.59 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3108eb80-94ca-4ef5-8d73-9d622a8c9a2b")
+		)
+		(pin "4"
+			(uuid "6bee3534-cd70-480e-9a30-f82aa25b8450")
+		)
+		(pin "2"
+			(uuid "cecbdfb6-a6e4-4f06-8399-de119644effb")
+		)
+		(pin "3"
+			(uuid "10e1841a-dbad-414d-9418-45abd7c9e537")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 26.67 128.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40ee2e79-c827-4615-877e-e16ecfe57d57")
+		(property "Reference" "#PWR010"
+			(at 26.67 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 26.67 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 26.67 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "63d1ab8e-4770-4351-8a79-385cef07c3db")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 26.67 21.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "41478271-ce53-42c2-ac0a-d159c8917f12")
+		(property "Reference" "#PWR03"
+			(at 26.67 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 26.67 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 26.67 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "30cdd3f2-9a71-4dbf-ac46-ddef5b4e1a86")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 118.11 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "448a8368-a442-46d4-97ca-d5ca4a6c6fd0")
+		(property "Reference" "D6"
+			(at 122.174 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 129.54 25.3298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 119.38 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 120.65 38.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 118.11 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 118.11 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "55a84b18-1611-4b74-81ff-ad1bbe950547")
+		)
+		(pin "4"
+			(uuid "764ac236-0aba-4c26-8824-8f41e4402a77")
+		)
+		(pin "2"
+			(uuid "0611100d-2e7a-499f-b2ec-33ad2c0a0e9e")
+		)
+		(pin "3"
+			(uuid "907a3a39-4272-4d36-8330-95dc82869ed7")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 148.59 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "45e22c2c-ef51-4cfd-919f-f54c3443d6f2")
+		(property "Reference" "D28"
+			(at 152.654 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 160.02 86.2898 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 149.86 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 151.13 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 148.59 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 148.59 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "673b3217-d7a2-47fa-bb22-91b4905a6645")
+		)
+		(pin "4"
+			(uuid "666f4368-8413-4bd1-acac-0840700c551c")
+		)
+		(pin "2"
+			(uuid "44c28b23-39ca-4c63-99cf-3434d51bce1f")
+		)
+		(pin "3"
+			(uuid "76a8ff29-ac7f-4292-80f2-ff90b0e145c6")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 148.59 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4e6e2240-94db-4b80-b94f-3b3e4d6642cc")
+		(property "Reference" "D38"
+			(at 152.654 114.046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 160.02 116.7698 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 149.86 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 151.13 130.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 148.59 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 148.59 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bb8b1aa2-47e8-4908-abb0-43078a55dcca")
+		)
+		(pin "4"
+			(uuid "b758124f-fdd5-4792-a90a-e3c0cfee6ca3")
+		)
+		(pin "2"
+			(uuid "037dc54c-0ac0-43ba-9e29-6fbda8842128")
+		)
+		(pin "3"
+			(uuid "9383995f-5310-4977-8925-978146281888")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 57.15 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5364ccc1-8473-481f-b029-85e3dd432d2f")
+		(property "Reference" "D12"
+			(at 61.214 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 68.58 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 58.42 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 59.69 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 57.15 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 57.15 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "51960518-652a-4437-a393-2233afa6201b")
+		)
+		(pin "4"
+			(uuid "d85387f2-ffe2-4ca8-9474-c529d11e79f0")
+		)
+		(pin "2"
+			(uuid "06d70da4-726c-452d-b985-2ad72b36ab7f")
+		)
+		(pin "3"
+			(uuid "cdedfb5c-e591-40cc-83e8-46483821a99c")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 102.87 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "55cec848-b402-4666-ac06-34d484df0cdd")
+		(property "Reference" "D15"
+			(at 106.934 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 114.3 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 104.14 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 105.41 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 102.87 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6263389d-6445-4ce3-8cc2-e1f498702025")
+		)
+		(pin "4"
+			(uuid "e316a03f-7010-42a9-af87-d9e3ff04f04f")
+		)
+		(pin "2"
+			(uuid "9e08a2ec-48d7-405e-acd9-42baabecbafc")
+		)
+		(pin "3"
+			(uuid "492d41be-a0e6-4a34-bb4e-58e447586595")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 163.83 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "625cc1dd-9dfa-41d3-b00a-6e4638a28051")
+		(property "Reference" "D49"
+			(at 167.894 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 175.26 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 165.1 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 166.37 160.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 163.83 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 163.83 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a459815f-5c16-4085-8e29-ce5fa2968e5d")
+		)
+		(pin "4"
+			(uuid "2c54817f-63e7-4576-b5d4-fa8891895bea")
+		)
+		(pin "2"
+			(uuid "d4082a7c-9587-4df8-80c8-ea562513cab5")
+		)
+		(pin "3"
+			(uuid "d453ecb1-a322-48af-951f-b458105d0e80")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 72.39 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "66724346-7f95-4f06-9481-37a3b751896d")
+		(property "Reference" "D33"
+			(at 76.454 114.046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 83.82 116.7698 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 73.66 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 74.93 130.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 72.39 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 72.39 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4cc36e2d-9488-4fa5-92c3-9a2ed4b574b2")
+		)
+		(pin "4"
+			(uuid "c7fdedeb-5091-4253-9187-960f57c37c3b")
+		)
+		(pin "2"
+			(uuid "36dc35e3-b17c-4c2a-b461-0a31c842f8cc")
+		)
+		(pin "3"
+			(uuid "278ca922-c7f9-42af-be4f-e27e0f12f172")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 57.15 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "69a9a9b6-7552-42e8-87d8-63f14ca37094")
+		(property "Reference" "D32"
+			(at 61.214 114.046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 68.58 116.7698 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 58.42 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 59.69 130.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 57.15 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 57.15 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6cfa6da8-4d9e-4786-8537-4343941f82b9")
+		)
+		(pin "4"
+			(uuid "b59c1cb2-e226-44e5-a4b4-d63c89f73463")
+		)
+		(pin "2"
+			(uuid "862ac196-9f3e-4b86-ad6f-0e7697ce473f")
+		)
+		(pin "3"
+			(uuid "e2e6a2b4-c3b4-4b4e-95c2-ce4016c02b04")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 26.67 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6dd2317d-7861-498b-b670-58945e27d37f")
+		(property "Reference" "#PWR04"
+			(at 26.67 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 26.67 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 26.67 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f01ec9b1-af11-4993-809c-4d6941c59542")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 133.35 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "708c39f3-6198-4c2c-ba13-c636e9d7bd51")
+		(property "Reference" "D47"
+			(at 137.414 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 144.78 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 134.62 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 135.89 160.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 133.35 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 133.35 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "faeabfeb-315e-48d1-a9d1-bb9f8e844491")
+		)
+		(pin "4"
+			(uuid "5df3cb3e-dbb0-43c2-b9a5-577c1eeda7ab")
+		)
+		(pin "2"
+			(uuid "db77641c-aee8-40d8-b5f4-493a2f632564")
+		)
+		(pin "3"
+			(uuid "dd9455e7-8bbe-4928-9be5-d839eb2d32b4")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 118.11 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "73db222a-507d-4c1f-b60f-49873ccc0826")
+		(property "Reference" "D26"
+			(at 122.174 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 129.54 86.2898 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 119.38 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 120.65 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 118.11 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 118.11 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ad4d1c4d-96e3-45ac-b242-5af074ca6e0a")
+		)
+		(pin "4"
+			(uuid "7310aaab-b11e-4367-ac39-364df807a272")
+		)
+		(pin "2"
+			(uuid "3c3bf581-50e6-46ed-834f-62c0a59fcd2a")
+		)
+		(pin "3"
+			(uuid "09ebfb2a-503f-4cec-a29f-b77982122a64")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 57.15 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7667a168-74ed-4e18-803d-de831897bbe6")
+		(property "Reference" "D52"
+			(at 61.214 175.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 68.58 177.7298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 58.42 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 59.69 191.135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 57.15 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 57.15 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2406dba8-41a7-45da-8ee8-5d8fec65c505")
+		)
+		(pin "4"
+			(uuid "3c3fc376-4246-4dfc-9035-67dbcef5a148")
+		)
+		(pin "2"
+			(uuid "442a5946-ec91-43d0-a603-3ce127d6950d")
+		)
+		(pin "3"
+			(uuid "e105adac-ce73-4243-a6bf-486749beedcb")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 41.91 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7ef2bc59-e90a-4259-b797-2692e66bc609")
+		(property "Reference" "D31"
+			(at 45.974 114.046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 53.34 116.7698 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 43.18 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 44.45 130.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 41.91 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 41.91 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8b4caf0a-1047-4527-b019-36ad2653d748")
+		)
+		(pin "4"
+			(uuid "3bbcfde1-ac5e-4c99-a4b0-4e7f74c3f724")
+		)
+		(pin "2"
+			(uuid "5a824722-9fa4-4945-bdb5-ef2072f96f3b")
+		)
+		(pin "3"
+			(uuid "8ca08f74-262f-45af-87fd-f5a513f04021")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 72.39 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "81625741-1ba3-4c56-bb2a-8f87e3d763f8")
+		(property "Reference" "D43"
+			(at 76.454 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 83.82 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 73.66 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 74.93 160.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 72.39 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 72.39 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b8cdd87d-69b6-40b0-808f-7f5877b56951")
+		)
+		(pin "4"
+			(uuid "583e6fa4-8fb4-4289-84f0-d2e0bd98fbc9")
+		)
+		(pin "2"
+			(uuid "0420fe3a-e4f9-4688-b3b3-a0b5705c1dce")
+		)
+		(pin "3"
+			(uuid "78f84633-32e1-49ac-9068-0db207e5c0eb")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 163.83 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "86934584-82d6-43e5-8c33-25f159291a51")
+		(property "Reference" "D29"
+			(at 167.894 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 175.26 86.2898 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 165.1 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 166.37 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 163.83 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 163.83 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5dea4eb3-bdaf-4d37-b65b-4019c06d2755")
+		)
+		(pin "4"
+			(uuid "2fa7e88a-3a91-4e9b-be53-2f83b1326e2f")
+		)
+		(pin "2"
+			(uuid "27c09cb2-547c-4db3-b667-c9c0125331de")
+		)
+		(pin "3"
+			(uuid "09ceceb3-e8d5-4cbb-bbf9-f941762d1889")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 133.35 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8ccb8d4f-d31c-48ae-aceb-cb0b738ce35c")
+		(property "Reference" "D17"
+			(at 137.414 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 144.78 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 134.62 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 135.89 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 133.35 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 133.35 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1c1a4759-89fe-4a5c-ae44-c26d05ba9491")
+		)
+		(pin "4"
+			(uuid "d68b860c-ef3d-4247-8fd8-e68036f14893")
+		)
+		(pin "2"
+			(uuid "bd360cba-e5a3-404a-a10e-1219957bb142")
+		)
+		(pin "3"
+			(uuid "9d882bff-7519-4a74-aeee-a6a0bc1d34ca")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 72.39 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "91c463a0-7009-4c98-9eb3-6e363794f642")
+		(property "Reference" "D53"
+			(at 76.454 175.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 83.82 177.7298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 73.66 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 74.93 191.135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 72.39 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 72.39 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c6eb6eaf-3789-481a-895a-39ebd6d59af3")
+		)
+		(pin "4"
+			(uuid "87a87df8-78ae-4ba0-849c-b0bfb278df3c")
+		)
+		(pin "2"
+			(uuid "b4c96a5c-c78b-477f-921d-dd8f1e4760c9")
+		)
+		(pin "3"
+			(uuid "1d15ab67-92e8-4e42-b194-ad83507f3299")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 26.67 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92fe7d8f-8f9c-41f8-ab67-71a2a439e61b")
+		(property "Reference" "#PWR08"
+			(at 26.67 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 26.67 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 26.67 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6b229c17-b0a5-441f-bbc5-5d1d77f77aba")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 102.87 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "940b4541-f1ab-4e2d-a97a-53e1c40a6c32")
+		(property "Reference" "D35"
+			(at 106.934 114.046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 114.3 116.7698 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 104.14 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 105.41 130.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 102.87 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "76c38765-793e-4133-bf49-e6fcf65c20a4")
+		)
+		(pin "4"
+			(uuid "91b9b39d-861c-4466-8120-0a62328260ab")
+		)
+		(pin "2"
+			(uuid "c422a856-a7a1-41d5-9f5c-69f7ce530e17")
+		)
+		(pin "3"
+			(uuid "befa4aaa-0c50-44e1-adf4-750f856cfa66")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 26.67 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9566628d-dc25-47a2-aac8-839e50b0406d")
+		(property "Reference" "#PWR014"
+			(at 26.67 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 26.67 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 26.67 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5780323a-852c-4213-a386-2ec4b75389fa")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 87.63 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "97192564-3c4d-469d-8d0e-50885903e7dd")
+		(property "Reference" "D34"
+			(at 91.694 114.046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 99.06 116.7698 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 88.9 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 90.17 130.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 87.63 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 87.63 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8aef8d19-5510-4327-b0b7-6ccddcd2a85c")
+		)
+		(pin "4"
+			(uuid "6012e854-b764-438a-9704-78fdafc31035")
+		)
+		(pin "2"
+			(uuid "55672a72-6b47-42db-88a2-12cdf64953f7")
+		)
+		(pin "3"
+			(uuid "93a685b9-cd97-436c-b1c0-5ec55527340c")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 41.91 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "97644262-d140-4d21-937e-389560b59c2d")
+		(property "Reference" "D21"
+			(at 45.974 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 53.34 86.2898 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 43.18 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 44.45 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 41.91 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 41.91 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8e0be8df-da1d-4b34-9536-6fcd6cae1a1b")
+		)
+		(pin "4"
+			(uuid "09cc6a3b-cc93-4c32-89d8-9e79a5a0dc47")
+		)
+		(pin "2"
+			(uuid "f3db73be-22d5-4562-afe6-c6792bfe904c")
+		)
+		(pin "3"
+			(uuid "5a103ad9-5369-4e16-9f39-9651ede1701d")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 26.67 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98ed1b54-0d16-4e47-8970-44cd90a95e0c")
+		(property "Reference" "#PWR06"
+			(at 26.67 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 26.67 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 26.67 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b192da26-ee51-41e8-95c0-3dc3dd7c41c6")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 41.91 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a1cac745-fefb-4189-aa45-fba6244c7e53")
+		(property "Reference" "D11"
+			(at 45.974 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 53.34 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 43.18 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 44.45 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 41.91 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 41.91 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b0c9362e-fbe8-42ad-8def-5e8d556aa40d")
+		)
+		(pin "4"
+			(uuid "1eeed20c-14ae-4b13-a132-45148a9226df")
+		)
+		(pin "2"
+			(uuid "665464a0-0ee7-4cbd-bb98-710f65fca27b")
+		)
+		(pin "3"
+			(uuid "2f0e356c-cd2f-4d84-b9cb-a68090974967")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 87.63 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a1d7ea2e-29fa-415f-b3a1-cdaa81ec937e")
+		(property "Reference" "D44"
+			(at 91.694 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 99.06 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 88.9 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 90.17 160.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 87.63 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 87.63 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d5ef3076-65e7-4056-bba3-c32d9c8bc51f")
+		)
+		(pin "4"
+			(uuid "5b7df168-bcca-4374-8671-f3cf1eb70c83")
+		)
+		(pin "2"
+			(uuid "caee7bf5-4def-417e-be35-97eb44caadc8")
+		)
+		(pin "3"
+			(uuid "2a1cceb5-b6bc-4957-af0f-3a3c34b3da5b")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 163.83 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a2054ac4-97ed-4bef-a69a-0ee72de6e27b")
+		(property "Reference" "D9"
+			(at 167.894 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 175.26 25.3298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 165.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 166.37 38.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 163.83 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 163.83 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "db9ebd5a-df36-4b78-9fe1-3e82bf656256")
+		)
+		(pin "4"
+			(uuid "a9987f80-0eef-4b1f-bf28-22f4ffe83bc0")
+		)
+		(pin "2"
+			(uuid "060f5da4-06d5-4505-a093-454918ca3bdd")
+		)
+		(pin "3"
+			(uuid "9711e330-bde2-434d-8571-1231b9898464")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 163.83 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a4ab9cf8-1fdf-42f2-8649-5456b985e2c1")
+		(property "Reference" "D39"
+			(at 167.894 114.046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 175.26 116.7698 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 165.1 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 166.37 130.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 163.83 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 163.83 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "00f8dfc3-eec5-45dd-b080-e8a721edf4ce")
+		)
+		(pin "4"
+			(uuid "5458d03b-7480-4e5b-a396-a6dae9f2b984")
+		)
+		(pin "2"
+			(uuid "fdcee5b0-77ca-4efb-b1b4-91ec0550aa4b")
+		)
+		(pin "3"
+			(uuid "c5d97b51-f53d-4aad-ad21-93ad1fd4a16d")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 26.67 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a4e369c5-b534-4b30-aad1-537766d67549")
+		(property "Reference" "D20"
+			(at 30.734 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 38.1 86.2898 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 27.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 29.21 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 26.67 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 26.67 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3f0a1fd4-d274-41b4-967a-b7c3fcfbb8e9")
+		)
+		(pin "4"
+			(uuid "3ffe3cc3-fbdd-4e7e-bbec-6f26d65d0ae0")
+		)
+		(pin "2"
+			(uuid "0d3cc679-0443-40a1-b60b-9c3a7d6ca212")
+		)
+		(pin "3"
+			(uuid "513fe91a-5653-4869-b141-e38916ecb6fb")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 41.91 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b5115eda-99ab-4f89-aa01-d4419aca2755")
+		(property "Reference" "D1"
+			(at 45.974 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 53.34 25.3298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 43.18 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 44.45 38.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 41.91 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 41.91 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e70e770e-f0a7-4bf4-bea1-e7121c6fa94f")
+		)
+		(pin "4"
+			(uuid "cf84b346-c325-43e8-b039-8015f1d502d9")
+		)
+		(pin "2"
+			(uuid "b6af11c1-a02e-49ef-850c-06b709f18bc6")
+		)
+		(pin "3"
+			(uuid "a6f4ec3f-9f33-4c83-9408-190a59416443")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 41.91 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b8e678ba-e94f-4507-ba1d-72b9c659a98e")
+		(property "Reference" "D41"
+			(at 45.974 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 53.34 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 43.18 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 44.45 160.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 41.91 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 41.91 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "de32a6c8-afc9-4781-99bd-e4e71ff035aa")
+		)
+		(pin "4"
+			(uuid "76681505-413d-4391-bb3e-8de642604cb7")
+		)
+		(pin "2"
+			(uuid "fc8b2a98-e40e-49c3-b715-9c5dcef5c975")
+		)
+		(pin "3"
+			(uuid "19b0bd17-a97d-45c4-9c74-feb0997f860f")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 41.91 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bba2b635-dd37-498d-a196-e027b67414ae")
+		(property "Reference" "D51"
+			(at 45.974 175.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 53.34 177.7298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 43.18 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 44.45 191.135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 41.91 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 41.91 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1747fcf9-4f56-49da-88d4-a3fa9f4879a2")
+		)
+		(pin "4"
+			(uuid "f0629af9-28ad-4ef4-a41b-8b33356509f6")
+		)
+		(pin "2"
+			(uuid "d81eb5c4-79d5-4b67-988b-37384a155246")
+		)
+		(pin "3"
+			(uuid "c757a425-8676-4666-b906-c4e518a53533")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 57.15 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c0877dec-8a5a-4eec-b282-eb1703f6f985")
+		(property "Reference" "D22"
+			(at 61.214 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 68.58 86.2898 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 58.42 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 59.69 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 57.15 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 57.15 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "45c077f6-1809-4ff5-90df-81a38115fd01")
+		)
+		(pin "4"
+			(uuid "f645518b-9c3d-408d-a410-2f97bb93a84d")
+		)
+		(pin "2"
+			(uuid "452805fa-53ee-4778-9d9b-65471a6c525e")
+		)
+		(pin "3"
+			(uuid "8dc4216a-44c3-4425-be60-ba1b62273784")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 148.59 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6acaf8f-ecf5-4f97-8fc7-e6d152d0a099")
+		(property "Reference" "D48"
+			(at 152.654 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 160.02 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 149.86 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 151.13 160.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 148.59 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 148.59 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "949f2fbd-ae65-43e3-ba74-f494dae4ddf8")
+		)
+		(pin "4"
+			(uuid "cfb4d1d3-b722-498d-8f67-7031ceb58be8")
+		)
+		(pin "2"
+			(uuid "3b3d1180-ec17-4d94-8374-fe07427292d8")
+		)
+		(pin "3"
+			(uuid "5ef32480-0d69-46f9-8a4e-0d8555a362e8")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 26.67 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c73f182f-37a9-45bb-adc2-2e7237799b95")
+		(property "Reference" "D10"
+			(at 30.734 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 38.1 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 27.94 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 29.21 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 26.67 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 26.67 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "50c979af-7e69-4f12-a628-3606ddd65ed1")
+		)
+		(pin "4"
+			(uuid "596ccf2d-69a4-47d2-be37-58abb17feecc")
+		)
+		(pin "2"
+			(uuid "6ab69c15-82d8-4a63-841f-be487d709894")
+		)
+		(pin "3"
+			(uuid "91bde8c2-00b4-4ead-9458-d1f42b7a4fb1")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 26.67 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cb0bf99e-c2ba-4ea2-841d-1e8b68f59833")
+		(property "Reference" "D40"
+			(at 30.734 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 38.1 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 27.94 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 29.21 160.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 26.67 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 26.67 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "804ac8c9-0a88-4065-8eef-04e6ee0ba454")
+		)
+		(pin "4"
+			(uuid "867713f8-c57f-401e-b613-6da5ee0609dc")
+		)
+		(pin "2"
+			(uuid "d22a45af-df34-404d-8acc-87ed9a5810cf")
+		)
+		(pin "3"
+			(uuid "dfe053d5-129b-418f-b5d7-c8a6d5a8bac9")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 26.67 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb90c5d2-0b4f-4ff9-8718-309099bc4212")
+		(property "Reference" "#PWR05"
+			(at 26.67 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 26.67 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 26.67 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2124c5f1-c711-4e23-b779-66b04817754a")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 26.67 113.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce364320-d9c8-4095-8053-2a2b20f11fa7")
+		(property "Reference" "#PWR09"
+			(at 26.67 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 26.67 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 26.67 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bf6579b3-7b35-4e2d-afcf-2b68f6a6d49b")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 26.67 82.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1da7021-2567-41a3-be5e-a79c7d59b100")
+		(property "Reference" "#PWR07"
+			(at 26.67 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 26.67 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 26.67 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "00a271b8-678a-45cd-842f-3760d01c9f4b")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 148.59 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d5204fc9-7170-44c8-a0f1-fd8ca94d1ac6")
+		(property "Reference" "D18"
+			(at 152.654 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 160.02 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 149.86 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 151.13 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 148.59 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 148.59 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b0b23da5-96cb-417a-84ef-de0c9aa8ca18")
+		)
+		(pin "4"
+			(uuid "aa3b1083-3ddc-44a5-ab68-b936820c7935")
+		)
+		(pin "2"
+			(uuid "d08f41c7-f722-4351-857e-dc658134dfa2")
+		)
+		(pin "3"
+			(uuid "570c5dea-bdba-43c4-b50e-61c1d9130dfb")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 72.39 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d68d914b-aeef-4ca0-841b-b7d0e4945dd2")
+		(property "Reference" "D3"
+			(at 76.454 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 83.82 25.3298 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 73.66 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 74.93 38.735 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 72.39 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 72.39 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e5bc409f-c0a2-400f-8220-c38a7f0b25dc")
+		)
+		(pin "4"
+			(uuid "2dda1ef1-623a-469b-a601-737d6a72c661")
+		)
+		(pin "2"
+			(uuid "613e6b1d-b170-4f2f-b277-c804f333dfef")
+		)
+		(pin "3"
+			(uuid "f574d8af-2bf5-4150-ae1b-aea51e6f0a3a")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 118.11 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d7a1063c-0614-43df-a9bc-f34d931d62a3")
+		(property "Reference" "D36"
+			(at 122.174 114.046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 129.54 116.7698 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 119.38 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 120.65 130.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 118.11 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 118.11 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1d427aea-9b21-4428-b72a-e0ab41b58145")
+		)
+		(pin "4"
+			(uuid "aab6b129-5f26-4332-8124-38bca25242f9")
+		)
+		(pin "2"
+			(uuid "799ccdd3-d38e-42f2-9ed9-8a0691249ca8")
+		)
+		(pin "3"
+			(uuid "c54288b4-ebe7-4913-a190-a5a3bcd96d46")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 163.83 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d9291a20-8d76-40d9-9714-54112cd90797")
+		(property "Reference" "D19"
+			(at 167.894 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 175.26 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 165.1 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 166.37 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 163.83 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 163.83 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e43ed634-5b7b-449a-8238-543e9e236853")
+		)
+		(pin "4"
+			(uuid "9d89a660-9d1c-4042-8672-cbbefdece592")
+		)
+		(pin "2"
+			(uuid "aa803cf3-3585-4740-9cbf-594ceea833a4")
+		)
+		(pin "3"
+			(uuid "b91740ba-27ec-41c7-bb79-5a03a7dfad7d")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 26.67 173.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "deb6ad96-16dc-413b-b193-65ea788136ea")
+		(property "Reference" "#PWR013"
+			(at 26.67 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 26.67 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 26.67 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e3da60e6-aba7-4848-b86c-c13fe39dc289")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 72.39 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e1ea87ed-fe04-4e83-9c35-c42cdc38dbff")
+		(property "Reference" "D23"
+			(at 76.454 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 83.82 86.2898 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 73.66 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 74.93 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 72.39 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 72.39 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "15ef2bff-2a0e-4262-b1d9-f0798af3146f")
+		)
+		(pin "4"
+			(uuid "5d327687-3f30-4347-97b7-d73885ebf5eb")
+		)
+		(pin "2"
+			(uuid "205cb020-d194-476d-94f7-8630d193abc2")
+		)
+		(pin "3"
+			(uuid "2cf1cc31-edb8-4448-a7a5-1bb812fdd37e")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 102.87 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e7380812-998d-449d-89a6-42ad115af6ce")
+		(property "Reference" "D45"
+			(at 106.934 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 114.3 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 104.14 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 105.41 160.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 102.87 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "10e8cc14-cece-4ab7-af8b-eada6fcd6dcf")
+		)
+		(pin "4"
+			(uuid "b36fdfed-fc95-46a5-afb9-099e2219c9d6")
+		)
+		(pin "2"
+			(uuid "8ba905b3-63e0-4340-8868-e4d0c3b413d2")
+		)
+		(pin "3"
+			(uuid "5b4cb8fe-8bca-4616-a4c5-df95e6353714")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 26.67 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "efe46a3b-1963-417e-8e30-d1088dee90dd")
+		(property "Reference" "D30"
+			(at 30.734 114.046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 38.1 116.7698 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 27.94 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 29.21 130.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 26.67 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 26.67 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ffd7618d-f734-4fbe-9f27-05c80deeca07")
+		)
+		(pin "4"
+			(uuid "2aa6b970-800b-418f-860d-f26e41622e80")
+		)
+		(pin "2"
+			(uuid "d84e0ee3-fd04-42f5-aedc-94009aea3c1d")
+		)
+		(pin "3"
+			(uuid "1e80be21-092d-4683-bb3a-ba42e1b74171")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 133.35 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fdf7fe7e-60a0-4824-84ec-0ee3ae6f3f14")
+		(property "Reference" "D27"
+			(at 137.414 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 144.78 86.2898 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 134.62 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 135.89 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 133.35 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 133.35 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6829a923-5e25-4246-bcbe-e422e3774a43")
+		)
+		(pin "4"
+			(uuid "9342d58f-0ecb-48a1-aa1a-6beb8661163e")
+		)
+		(pin "2"
+			(uuid "587fa01e-e3c1-453c-a986-3071bccc5e74")
+		)
+		(pin "3"
+			(uuid "7f8e68c3-33bc-4572-aa8c-b6b39ea95be0")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Extended:LED, WS2812B, 5050")
+		(at 57.15 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fe23c52c-8866-416e-9290-0c9e911658f3")
+		(property "Reference" "D42"
+			(at 61.214 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 68.58 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 58.42 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131538_XINGLIGHT-XL-5050RGBC-WS2812B-S_C22461793.pdf"
+			(at 59.69 160.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 57.15 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22461793"
+			(at 57.15 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1100709b-533f-4190-81d7-465ccca70f2a")
+		)
+		(pin "4"
+			(uuid "5086d52c-e628-447e-839a-36de543a0025")
+		)
+		(pin "2"
+			(uuid "87540212-9b25-4eac-ac05-bfcdd868e87d")
+		)
+		(pin "3"
+			(uuid "1785fe3e-b857-4a29-a142-51a7e881f837")
+		)
+		(instances
+			(project "LinkLight-PCB"
+				(path "/2d3a7c7c-6b11-479e-a93f-d6ace336c1fb/62131a7f-5d2a-4837-b523-39859d548540"
+					(reference "D42")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
